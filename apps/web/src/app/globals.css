@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap");
+
+@layer base {
+  body {
+    @apply bg-riven-bg text-riven-text font-sans antialiased;
+  }
+
+  * {
+    @apply border-riven-border;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-riven-bg;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-riven-dim rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-riven-sub;
+  }
+}
+
+@layer components {
+  .font-data {
+    font-family: "JetBrains Mono", monospace;
+  }
+}
